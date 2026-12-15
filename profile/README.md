@@ -9,9 +9,9 @@
   <a href="https://github.com/sponsors/airscripts">Sponsor</a>
 </p>
 
-Krabblab builds open-source software for agents that you run on your own machines, with
-your own models, channels, and keys. Every project keeps a small core, adds the rest
-through plugins, and enforces its limits in code rather than asking a model to respect them.
+Krabblab is an open collective building software for agents that you run yourself: on
+your own machines, with your own models, channels, and keys. Everything we make is open
+source, and anyone can follow the work, report a problem, or bring an idea.
 
 ## Krabb
 
@@ -20,23 +20,23 @@ through plugins, and enforces its limits in code rather than asking a model to r
 </a>
 
 Krabb is a light, composable agent runtime and OS, written in Rust. It runs on Linux, macOS,
-and Windows, and answers you in the chat apps you already use.
+and Windows, from a single-board computer to a large server, and answers you in the chat
+apps you already use. Start at [krabb.sh](https://krabb.sh).
 
-```sh
-curl -fsSL https://krabb.sh/install.sh | sh
-```
+## How We Build
 
-## What We Hold To
-
-- **You are in charge.** Our software runs for you, on your machines, and sends us nothing
-  by default.
-- **Small core, optional plugins.** The core knows no provider, channel, or tool.
-- **Enforced, not requested.** Limits that matter hold in code and sandboxes, not in prompts.
-- **Honest output.** Say what happened, what did not, and what could not be checked.
+- Our software runs for you, on your machines, and sends us nothing by default.
+- Each project keeps a small core and adds the rest through plugins.
+- Limits that matter are enforced in code and sandboxes, never left to a prompt.
+- We say what happened, what did not, and what we could not check.
 
 ## In The Lab
 
 <img src="https://raw.githubusercontent.com/krabblab/.github/main/profile/assets/molting.svg" width="880" alt="More is molting in the lab. New projects grow a shell here before they ship.">
 
-Suggestions and bug reports arrive as issues in each project. Security reports go
-privately to the address in [SECURITY.md](https://github.com/krabblab/.github/blob/main/SECURITY.md).
+## Join In
+
+Krabblab is open to everyone. Report bugs and suggest ideas as issues in each project, read
+the news on [krabb.sh](https://krabb.sh/blog/), and [sponsor the lab](https://github.com/sponsors/airscripts)
+if you want to keep it running. Security reports go privately to the address in
+[SECURITY.md](https://github.com/krabblab/.github/blob/main/SECURITY.md).
