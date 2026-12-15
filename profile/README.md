@@ -56,5 +56,5 @@ to, news lands on the [blog](https://krabb.sh/blog/), and
 [sponsoring](https://github.com/sponsors/airscripts) keeps the lab running. Security problems
 go privately to the contact in [SECURITY.md](https://github.com/krabblab/.github/blob/main/SECURITY.md).
 
-<sub>Krabb is released under the Apache-2.0 license. Its name and logo are covered by the
-<a href="https://github.com/krabblab/krabb/blob/main/TRADEMARK.md">trademark policy</a>.</sub>
+*Krabb is released under the Apache-2.0 license. Its name and logo are covered by the
+[trademark policy](https://github.com/krabblab/krabb/blob/main/TRADEMARK.md).*
