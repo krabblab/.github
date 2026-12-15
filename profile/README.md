@@ -15,9 +15,11 @@ or bring an idea.
 
 ## Krabb
 
-<a href="https://github.com/krabblab/krabb">
-  <img src="https://raw.githubusercontent.com/krabblab/.github/main/profile/assets/krabb-card.svg" width="880" alt="Krabb: a light agent runtime and OS, from a single-board computer to a large server.">
-</a>
+<p>
+  <a href="https://github.com/krabblab/krabb">
+    <img src="https://raw.githubusercontent.com/krabblab/.github/main/profile/assets/krabb-card.svg" width="880" alt="Krabb: a light agent runtime and OS, from a single-board computer to a large server.">
+  </a>
+</p>
 
 [**Krabb**](https://github.com/krabblab/krabb) is a **light, composable agent runtime and OS**,
 written in Rust. It fits on a [single-board computer](https://krabb.sh/docs/single-board-computers/)
@@ -49,7 +51,9 @@ back into the open projects and the community around them, so both can keep grow
 
 ## In The Lab
 
-<img src="https://raw.githubusercontent.com/krabblab/.github/main/profile/assets/molting.svg" width="880" alt="More is molting in the lab. New projects grow a shell here before they ship.">
+<p>
+  <img src="https://raw.githubusercontent.com/krabblab/.github/main/profile/assets/molting.svg" width="880" alt="More is molting in the lab. New projects grow a shell here before they ship.">
+</p>
 
 > [!NOTE]
 > Not everything we work on is public yet. When a new project is ready, it shows up here first.
