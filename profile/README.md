@@ -10,8 +10,8 @@
 </p>
 
 Krabblab is an open collective building software for agents you run *yourself*: on your own
-machines, with your own models, channels, and keys. Everything here is open source, and
-anyone can follow along, open an issue, or bring an idea.
+machines, with your own models, channels, and keys. Anyone can follow along, open an issue,
+or bring an idea.
 
 ## Krabb
 
@@ -34,6 +34,14 @@ matter, such as which files an agent may touch, are
 [enforced in code](https://krabb.sh/docs/access/), and in a sandbox wherever the system has
 one, rather than left to a prompt. When something fails, we would rather tell you exactly
 what went wrong than pretend it worked.
+
+## Free And Open
+
+What we make for you to run is open source, free, and self-hostable, and we work hard to
+make it run on any hardware, operating system, and architecture. Later we will also offer
+paid services on top, such as support or a hosted Krabb that we run, update, and secure for
+you. They add convenience and never put a feature behind a paywall. What they earn goes
+back into the open projects and the community around them, so both can keep growing.
 
 ## In The Lab
 
